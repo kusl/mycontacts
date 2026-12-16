@@ -5860,9 +5860,9 @@ sass@1.108.2:
     "@parcel/watcher" "^2.4.1"
 
 sax@^1.2.4:
-  version "1.8.0"
-  resolved "https://registry.yarnpkg.com/sax/-/sax-1.8.0.tgz#87d68e2ebd174b6d7679eceb303f06c9100bac1d"
-  integrity sha512-f92gKc12rBI6yXlvk3mBZph6DgEbgLexxFXoRJl5zBiG9KtP3vb3PW3NCVoMkZ7mAlxJbWTjW1hsdCHnE4XU4A==
+  version "1.8.1"
+  resolved "https://registry.yarnpkg.com/sax/-/sax-1.8.1.tgz#15ead9f64ca92bd97beae32dca8ed8010a93f9ca"
+  integrity sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==
 
 schema-utils@^4.0.0, schema-utils@^4.2.0, schema-utils@^4.3.3, schema-utils@^4.8.1, schema-utils@^4.8.5, schema-utils@^4.8.6:
   version "4.8.7"
