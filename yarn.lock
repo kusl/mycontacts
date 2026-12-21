@@ -1391,9 +1391,9 @@
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
 
 "@harperfast/extended-iterable@^1.0.3":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@harperfast/extended-iterable/-/extended-iterable-1.0.5.tgz#be0e33796dcbcb32b40ff7ac44925a1b37e7c006"
-  integrity sha512-4ScXlphaKEa49RpHmqwATq9QI9aUTdWVYDlJkzxhsD7ShJP+pHCYLznMO9n/wREY8jPjRZ59wLJY6HM5yB5Gkw==
+  version "1.0.6"
+  resolved "https://registry.yarnpkg.com/@harperfast/extended-iterable/-/extended-iterable-1.0.6.tgz#842f7602a4691a80902f349fd85245ef2cd697bd"
+  integrity sha512-0KwPyaFMvmECxqiPnPDd7oCA8nB1KIkRwk0Mx9I5KzmjU23XpPNY524ylc40hBSiezfKAFlBuMkclaSU0wINSQ==
 
 "@inquirer/ansi@^2.1.2":
   version "2.1.2"
