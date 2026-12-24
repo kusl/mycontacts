@@ -5025,9 +5025,9 @@ needle@^2.5.2:
     sax "^1.2.4"
 
 needle@^3.1.0:
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/needle/-/needle-3.5.0.tgz#aa2023642cb41b11a11babb733fd8fa952919112"
-  integrity sha512-jaQyPKKk2YokHrEg+vFDYxXIHTCBgiZwSHOoVx/8V3GIBS8/VN6NdVRmg8q1ERtPkMvmOvebsgga4sAj5hls/w==
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/needle/-/needle-3.5.1.tgz#7db9605f35a407ba08d4b72d140d4be365e279c5"
+  integrity sha512-SZs6+L+WQbq+/uwU/aG5yysJoqZKaXVLdjIK+gzabXucENqorCzOZh4vgq+lNMxNcevH4egPSGYsRPHHIKFoEA==
   dependencies:
     iconv-lite "^0.6.3"
     sax "^1.2.4"
