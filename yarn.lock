@@ -5026,18 +5026,18 @@ nanoid@^3.3.20:
   integrity sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==
 
 needle@^2.5.2:
-  version "2.9.1"
-  resolved "https://registry.yarnpkg.com/needle/-/needle-2.9.1.tgz#22d1dffbe3490c2b83e301f7709b6736cd8f2684"
-  integrity sha512-6R9fqJ5Zcmf+uYaFgdIHmLwNldn5HbK8L5ybn7Uz+ylX/rnOsSp1AHcvQSrCaFN+qNM1wpymHqD7mVasEOlHGQ==
+  version "2.9.2"
+  resolved "https://registry.yarnpkg.com/needle/-/needle-2.9.2.tgz#ebbdb88065071d964da015c7cd5cb919c52a9b49"
+  integrity sha512-U3PQZntA2Tx/XIcXY3jLB0AlbjXV/gc5S/+v4n/EIAmN2LWx3BjyTxKgFoy3/UVb7/P1VIKEkU0u4d2Ey8ywJg==
   dependencies:
     debug "^3.2.6"
     iconv-lite "^0.4.4"
     sax "^1.2.4"
 
 needle@^3.1.0:
-  version "3.5.2"
-  resolved "https://registry.yarnpkg.com/needle/-/needle-3.5.2.tgz#337e67b0a5476352504bea4d08b27bf3aeaf5b99"
-  integrity sha512-J/5SQ98P+1zuGyoWYQQSm2SXI18RLYAcAogphaKURQsiz3RLjfFKbNP8u2QqQXbGmhSiXL3H6MpOcAHCXFWVew==
+  version "3.5.3"
+  resolved "https://registry.yarnpkg.com/needle/-/needle-3.5.3.tgz#96a5fc7326025fed7caf7bd173244ece81535070"
+  integrity sha512-aHxQ5ehJ67ueFdonykx0KXWAK8zwcammwy0oM1saxWT0amE8bptNTQ7EqOzZ/eBUH8KaBh480MnSTIWV4EaEcw==
   dependencies:
     iconv-lite "^0.6.3"
     sax "^1.2.4"
