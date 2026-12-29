@@ -6436,9 +6436,9 @@ webpack-dev-middleware@8.6.0:
     ws "^8.18.3"
 
 webpack-dev-middleware@^8.4.0:
-  version "8.9.1"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.9.1.tgz#ec2f9bc620570c272b7f4393e1ef586cb3a892d6"
-  integrity sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==
+  version "8.10.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.10.0.tgz#2ad6cfb43ea099b26752c335e50ab78b97116909"
+  integrity sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
