@@ -5430,9 +5430,9 @@ powershell-utils@^0.2.0, powershell-utils@^0.2.1:
   integrity sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A==
 
 probe-image-size@^7.2.3:
-  version "7.5.0"
-  resolved "https://registry.yarnpkg.com/probe-image-size/-/probe-image-size-7.5.0.tgz#8246c0f004fd35bbbd246333fc57c5550859395b"
-  integrity sha512-ietdx4XPgmnzHRZOq1/KtcnsBkL4bRsBe+Szj5Tuq1/KPqDG42OspG1IhJb7vz6Z9pSzhp0J6UPnw6hujJTWoQ==
+  version "7.6.0"
+  resolved "https://registry.yarnpkg.com/probe-image-size/-/probe-image-size-7.6.0.tgz#60c10e1823e80de5e01e811a5c52d66245c05bde"
+  integrity sha512-iZ59gQl2/CWj0drY8c4AWMOL3S+l2ylWjwPeqJF9/I+3DWBMZtWFHA0vssPIp/kySXX/Z9jtOEzcjs6yq5Hz4w==
   dependencies:
     lodash.merge "^4.6.2"
     needle "^2.5.2"
