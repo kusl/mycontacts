@@ -4124,9 +4124,9 @@ http-proxy-middleware@4.2.1:
     micromatch "^4.0.8"
 
 http-proxy-middleware@^4.1.1:
-  version "4.2.2"
-  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-4.2.2.tgz#5218c29cef50ee4b5e8db63e481a285d50ecd6d7"
-  integrity sha512-GHP6tbjWsdSZbWSyqYvwPwoR76ozJ2IccVYoBR702N9vfqO0KBIwJ9vkDRErxwbb5Z6ej2Wn+9D/YitlUTseSQ==
+  version "4.2.3"
+  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-4.2.3.tgz#787a6b463e116f89f59fde10df848b1d8b354422"
+  integrity sha512-lzbU9rK7myfCRo27xyjn217C4v+3kLHB/zHw7ZU0SPar6XN5WUZURqLPJi+1eR9dxOHqa1VLGglQuS8UbjX9Jw==
   dependencies:
     debug "^4.4.3"
     httpxy "^0.5.6"
